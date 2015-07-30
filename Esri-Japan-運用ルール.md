@@ -2,7 +2,9 @@
 
 ### 新規のウィジェット追加
 追加するウィジェット名のブランチを切って、ウィジェット追加後に Pull Request を送ってください。
+
 例）Clustering ウィジェットを追加する際
+
 1. Clustering ブランチを作成
 1. Clustering ブランチに作成したウィジェット フォルダーを追加（Commit）
 1. Clustering ブランチを master ブランチにマージ
